@@ -2,6 +2,8 @@
 
 @react-pdf/renderer を試すプロジェクト。年間読書レポートをWeb UIとPDFの両方で表示する。
 
+![PDF出力例](1.png)
+
 ## 構成
 
 - 共通hooks (`useReadingReport`) でフィルター・集計ロジックを管理

@@ -1,4 +1,4 @@
-# try-react-pdf-renderer
+# dokusho-report
 
 @react-pdf/renderer を試すプロジェクト。年間読書レポートをWeb UIとPDFの両方で表示する。
 

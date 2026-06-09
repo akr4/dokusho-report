@@ -2,7 +2,7 @@
 
 @react-pdf/renderer を試すプロジェクト。年間読書レポートをWeb UIとPDFの両方で表示する。
 
-![PDF出力例](1.png)
+![PDF出力例](docs/screenshot.avif)
 
 ## 構成
 
